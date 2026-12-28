@@ -1,0 +1,3 @@
+interface:
+  display_name: "Codex Quota"
+  short_description: "Check remaining Codex usage and local reset times"
